@@ -17,7 +17,7 @@ window.ContactModule = {
             </div>
         `;
         document.getElementById('ghBtn')?.addEventListener('click', () => window.open(APP_CONFIG.GITHUB_HOMEPAGE, '_blank'));
-        document.getElementById('biliBtn')?.addEventListener('click', () => window.open(`${APP_CONFIG.BILI_SPACE_URL}${APP_CONFIG.BILI_UID}`, '_blank'));
+        document.getElementById('biliBtn')?.addEventListener('click', () => window.open("https://space.bilibili.com/3493135097269095", '_blank'));
         document.getElementById('qqBtn')?.addEventListener('click', () => this.openQQ());
         document.getElementById('wxBtn')?.addEventListener('click', () => this.copyWechat());
     },

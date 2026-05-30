@@ -13,15 +13,15 @@ window.ProfileModule = {
                     <div class="avatar-circle-big" id="avatarShake">
                         <img id="dynamic-qq-avatar" class="avatar-img" src="" alt="avatar">
                     </div>
-                    <div class="display-name">ssbtt</div>
-                    <p style="margin-top: 6px;"><i class="fas fa-map-pin"></i> 数字漫游者 · 创造不息</p>
+                    <div class="display-name">Zarijaden</div>
+                    <p style="margin-top: 6px;"><i class="fas fa-map-pin"></i> 万物可爱 · 生活明朗</p>
                 </div>
                 <div style="margin-top: 20px;">
-                    <p style="font-size: 1rem; max-width: 480px; margin: 0 auto;">⚡ 全栈爱好者 | 游戏设计探索者 | 开源精神实践者<br>🤔 "俺寻思之力"</p>
+                    <p style="font-size: 1rem; max-width: 480px; margin: 0 auto;">WOW！NICE！</p>
                 </div>
                 <div class="badge-group" style="justify-content: center; margin-top: 28px;">
-                    <div class="skill-badge" data-url="https://github.com/ssbtt114514"><i class="fab fa-github"></i> GitHub</div>
-                    <div class="skill-badge" data-url="https://space.bilibili.com/3546557150399113"><i class="fab fa-bilibili"></i> B站创作</div>
+                    <div class="skill-badge" data-url="https://github.com/Zarijaden"><i class="fab fa-github"></i> GitHub</div>
+                    <div class="skill-badge" data-url="https://space.bilibili.com/3493135097269095"><i class="fab fa-bilibili"></i> B站创作</div>
                 </div>
             </div>
         `;

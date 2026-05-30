@@ -2,11 +2,9 @@
 const PAGE_MODULES = [
     { id: 'profile', name: '主页', icon: 'fas fa-user-astronaut', module: window.ProfileModule },
     { id: 'skills', name: '技能', icon: 'fas fa-laptop-code', module: window.SkillsModule },
-    { id: 'games', name: '游戏', icon: 'fas fa-gamepad', module: window.GamesModule },
     { id: 'identity', name: '身份', icon: 'fas fa-id-card', module: window.IdentityModule },
     { id: 'experience', name: '经历', icon: 'fas fa-history', module: window.ExperienceModule },
     { id: 'github', name: '仓库', icon: 'fab fa-github', module: window.GitHubModule },
-    { id: 'bilibili', name: '项目', icon: 'fas fa-code-branch', module: window.BilibiliModule },
     { id: 'contact', name: '联系', icon: 'fas fa-address-card', module: window.ContactModule }
 ];
 

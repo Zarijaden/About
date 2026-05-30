@@ -1,12 +1,12 @@
 // config/config.js - 全局配置
 window.APP_CONFIG = {
     // 基础信息
-    QQ_NUMBER: '1973737092',
-    WECHAT_ID: 'ssbtt114514',
+    QQ_NUMBER: '3698845827',
+    WECHAT_ID: 'Zhi_MC',
     
     // GitHub配置
-    GITHUB_API_URL: 'https://api.github.com/users/ssbtt114514/repos?sort=updated&per_page=100',
-    GITHUB_HOMEPAGE: 'https://github.com/ssbtt114514',
+    GITHUB_API_URL: 'https://api.github.com/users/Zarijaden/repos?sort=updated&per_page=100',
+    GITHUB_HOMEPAGE: 'https://github.com/Zarijaden',
     
     // 项目配置
     CONFIG_JSON_URL: './config.json',
