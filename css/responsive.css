@@ -1,0 +1,26 @@
+/* =========================================================
+   responsive.css — touch / mobile tuning
+   ========================================================= */
+@media (pointer: coarse) {
+    .tab-btn:hover, .contact-btn:hover, .skill-badge:hover, .thanks-btn:hover { transform: none; }
+}
+
+@media (max-width: 900px) {
+    .profile-main { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .page-tabs { gap: 6px; padding: 6px; }
+    .tab-btn { min-height: 44px; padding: 0 13px; border-radius: 14px; }
+    .tab-btn span { display: none; }
+    .tab-btn i { font-size: .95rem; }
+    .avatar-circle-big { width: 116px; height: 116px; }
+    .video-modal-content { max-height: 92vh; border-radius: 22px; }
+    .video-modal-thumb { border-radius: 22px 22px 0 0; }
+    .video-modal-body { padding: 18px 18px 20px; }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+    .app-wrapper { padding-top: 10px; }
+    .pages-container, .cube-stage { min-height: 420px; }
+}
